@@ -1,0 +1,156 @@
+
+--- HR@10 (mean ± std across seeds) ---
+Model                       | ml-1m           | lastfm          | citeulike-a     | AMusic          | AToy            
+----------------------------------------------------------------------------------------------------------------------
+DeepCF                      | 0.6834±0.0030 (n=3)| 0.8805±0.0058 (n=3)| 0.8372±0.0020 (n=3)| 0.4163±0.0162 (n=3)| 0.4145±0.0565 (n=3)
+DeepCF + RP-UCB             | 0.6758±0.0064 (n=3)| 0.8784±0.0027 (n=3)| 0.8455±0.0017 (n=3)| 0.4026±0.0108 (n=3)| 0.3959±0.0165 (n=3)
+DeepCF + RP-UCB + Attn      | 0.6882±0.0032 (n=3)| 0.8851±0.0053 (n=3)| 0.8469±0.0009 (n=3)| 0.4155±0.0135 (n=3)| 0.4427±0.0429 (n=3)
+MIND                        | 0.5639±0.0189 (n=3)| 0.8185±0.0136 (n=3)| 0.8165±0.0044 (n=3)| 0.3502±0.0076 (n=3)| 0.3348±0.0062 (n=3)
+MIND + RP-UCB (multi)       | 0.5073±0.0376 (n=3)| 0.8005±0.0073 (n=3)| 0.8116±0.0024 (n=3)| 0.3504±0.0039 (n=3)| 0.3223±0.0039 (n=3)
+MIND + RP-UCB (K=1)         | 0.7006±0.0025 (n=3)| 0.8991±0.0023 (n=3)| 0.8559±0.0039 (n=3)| 0.3778±0.0071 (n=3)| 0.3609±0.0132 (n=3)
+Pinterest DCM (K=7)         | 0.5341±0.0215 (n=3)| 0.8210±0.0062 (n=3)| 0.7916±0.0163 (n=3)| 0.3836±0.0391 (n=3)| 0.3358±0.0032 (n=3)
+DCM + RP-UCB (7 heads)      | 0.6472±0.0158 (n=3)| 0.8616±0.0247 (n=3)| 0.8059±0.0113 (n=3)| 0.3707±0.0090 (n=3)| 0.3511±0.0109 (n=3)
+DCM + RP-UCB (K*d)          | 0.6886±0.0022 (n=3)| 0.8886±0.0033 (n=3)| 0.8413±0.0037 (n=3)| 0.4002±0.0049 (n=3)| 0.3792±0.0041 (n=3)
+DCM + RP-UCB (d)            | 0.6981±0.0041 (n=3)| 0.8943±0.0061 (n=3)| 0.8374±0.0068 (n=3)| 0.3842±0.0032 (n=3)| 0.3720±0.0088 (n=3)
+
+--- NDCG@10 (mean ± std across seeds) ---
+Model                       | ml-1m           | lastfm          | citeulike-a     | AMusic          | AToy            
+----------------------------------------------------------------------------------------------------------------------
+DeepCF                      | 0.4119±0.0022 (n=3)| 0.6497±0.0041 (n=3)| 0.6241±0.0006 (n=3)| 0.2472±0.0059 (n=3)| 0.2357±0.0218 (n=3)
+DeepCF + RP-UCB             | 0.4081±0.0011 (n=3)| 0.6494±0.0030 (n=3)| 0.6275±0.0018 (n=3)| 0.2409±0.0048 (n=3)| 0.2300±0.0072 (n=3)
+DeepCF + RP-UCB + Attn      | 0.4163±0.0014 (n=3)| 0.6507±0.0066 (n=3)| 0.6408±0.0020 (n=3)| 0.2516±0.0075 (n=3)| 0.2457±0.0178 (n=3)
+MIND                        | 0.3168±0.0131 (n=3)| 0.5806±0.0216 (n=3)| 0.5618±0.0032 (n=3)| 0.2098±0.0055 (n=3)| 0.1973±0.0042 (n=3)
+MIND + RP-UCB (multi)       | 0.2878±0.0217 (n=3)| 0.5564±0.0101 (n=3)| 0.5585±0.0037 (n=3)| 0.2124±0.0016 (n=3)| 0.1845±0.0054 (n=3)
+MIND + RP-UCB (K=1)         | 0.4261±0.0023 (n=3)| 0.6798±0.0020 (n=3)| 0.6419±0.0021 (n=3)| 0.2343±0.0054 (n=3)| 0.2165±0.0055 (n=3)
+Pinterest DCM (K=7)         | 0.3014±0.0107 (n=3)| 0.5580±0.0103 (n=3)| 0.5408±0.0163 (n=3)| 0.2217±0.0156 (n=3)| 0.1936±0.0033 (n=3)
+DCM + RP-UCB (7 heads)      | 0.3727±0.0122 (n=3)| 0.6220±0.0271 (n=3)| 0.5542±0.0190 (n=3)| 0.2176±0.0098 (n=3)| 0.2028±0.0113 (n=3)
+DCM + RP-UCB (K*d)          | 0.4142±0.0008 (n=3)| 0.6591±0.0066 (n=3)| 0.6233±0.0008 (n=3)| 0.2471±0.0007 (n=3)| 0.2238±0.0052 (n=3)
+DCM + RP-UCB (d)            | 0.4203±0.0033 (n=3)| 0.6739±0.0024 (n=3)| 0.6267±0.0040 (n=3)| 0.2351±0.0022 (n=3)| 0.2179±0.0014 (n=3)
+
+--- HR@100 (mean ± std across seeds) ---
+Model                       | ml-1m           | lastfm          | citeulike-a     | AMusic          | AToy            
+----------------------------------------------------------------------------------------------------------------------
+DeepCF                      | 0.6981±0.0060 (n=3)| 0.8901±0.0050 (n=3)| 0.8442±0.0018 (n=3)| 0.4317±0.0200 (n=3)| 0.4220±0.0630 (n=3)
+DeepCF + RP-UCB             | 0.6882±0.0063 (n=3)| 0.8872±0.0055 (n=3)| 0.8507±0.0042 (n=3)| 0.4080±0.0108 (n=3)| 0.3956±0.0143 (n=3)
+DeepCF + RP-UCB + Attn      | 0.7043±0.0064 (n=3)| 0.8960±0.0045 (n=3)| 0.8523±0.0020 (n=3)| 0.4165±0.0123 (n=3)| 0.4507±0.0480 (n=3)
+MIND                        | 0.5740±0.0188 (n=3)| 0.8258±0.0154 (n=3)| 0.8234±0.0037 (n=3)| 0.3549±0.0044 (n=3)| 0.3413±0.0066 (n=3)
+MIND + RP-UCB (multi)       | 0.5134±0.0394 (n=3)| 0.8103±0.0071 (n=3)| 0.8196±0.0052 (n=3)| 0.3568±0.0037 (n=3)| 0.3254±0.0048 (n=3)
+MIND + RP-UCB (K=1)         | 0.7139±0.0018 (n=3)| 0.9047±0.0012 (n=3)| 0.8633±0.0042 (n=3)| 0.3844±0.0047 (n=3)| 0.3678±0.0121 (n=3)
+Pinterest DCM (K=7)         | 0.5421±0.0233 (n=3)| 0.8246±0.0074 (n=3)| 0.7985±0.0152 (n=3)| 0.3864±0.0381 (n=3)| 0.3412±0.0073 (n=3)
+DCM + RP-UCB (7 heads)      | 0.6591±0.0166 (n=3)| 0.8702±0.0195 (n=3)| 0.8163±0.0139 (n=3)| 0.3797±0.0078 (n=3)| 0.3527±0.0124 (n=3)
+DCM + RP-UCB (K*d)          | 0.6998±0.0013 (n=3)| 0.8980±0.0029 (n=3)| 0.8480±0.0043 (n=3)| 0.4024±0.0073 (n=3)| 0.3757±0.0071 (n=3)
+DCM + RP-UCB (d)            | 0.7111±0.0046 (n=3)| 0.9031±0.0046 (n=3)| 0.8439±0.0073 (n=3)| 0.3898±0.0025 (n=3)| 0.3632±0.0092 (n=3)
+
+=== paired t-tests (n=3 seeds: suggestive, not confirmatory) ===
+  ml-1m        HR@10      pure mask effect (DeepCF)                     delta=-0.0077  p=0.1450  n=3
+* ml-1m        NDCG@10    pure mask effect (DeepCF)                     delta=-0.0039  p=0.0421  n=3
+  lastfm       HR@10      pure mask effect (DeepCF)                     delta=-0.0021  p=0.6290  n=3
+  lastfm       NDCG@10    pure mask effect (DeepCF)                     delta=-0.0003  p=0.9168  n=3
+  citeulike-a  HR@10      pure mask effect (DeepCF)                     delta=+0.0083  p=0.0618  n=3
+  citeulike-a  NDCG@10    pure mask effect (DeepCF)                     delta=+0.0035  p=0.1476  n=3
+  AMusic       HR@10      pure mask effect (DeepCF)                     delta=-0.0137  p=0.3283  n=3
+  AMusic       NDCG@10    pure mask effect (DeepCF)                     delta=-0.0063  p=0.3588  n=3
+  AToy         HR@10      pure mask effect (DeepCF)                     delta=-0.0186  p=0.7068  n=3
+  AToy         NDCG@10    pure mask effect (DeepCF)                     delta=-0.0057  p=0.7886  n=3
+  ml-1m        HR@10      pure attention effect (DeepCF)                delta=+0.0124  p=0.0890  n=3
+* ml-1m        NDCG@10    pure attention effect (DeepCF)                delta=+0.0082  p=0.0021  n=3
+  lastfm       HR@10      pure attention effect (DeepCF)                delta=+0.0067  p=0.3327  n=3
+  lastfm       NDCG@10    pure attention effect (DeepCF)                delta=+0.0013  p=0.8428  n=3
+  citeulike-a  HR@10      pure attention effect (DeepCF)                delta=+0.0014  p=0.2216  n=3
+* citeulike-a  NDCG@10    pure attention effect (DeepCF)                delta=+0.0133  p=0.0371  n=3
+  AMusic       HR@10      pure attention effect (DeepCF)                delta=+0.0130  p=0.5296  n=3
+  AMusic       NDCG@10    pure attention effect (DeepCF)                delta=+0.0107  p=0.3203  n=3
+  AToy         HR@10      pure attention effect (DeepCF)                delta=+0.0468  p=0.3528  n=3
+  AToy         NDCG@10    pure attention effect (DeepCF)                delta=+0.0157  p=0.3980  n=3
+* ml-1m        HR@10      combined mask+attention (DeepCF)              delta=+0.0047  p=0.0221  n=3
+* ml-1m        NDCG@10    combined mask+attention (DeepCF)              delta=+0.0044  p=0.0175  n=3
+  lastfm       HR@10      combined mask+attention (DeepCF)              delta=+0.0046  p=0.4226  n=3
+  lastfm       NDCG@10    combined mask+attention (DeepCF)              delta=+0.0010  p=0.8194  n=3
+* citeulike-a  HR@10      combined mask+attention (DeepCF)              delta=+0.0097  p=0.0199  n=3
+* citeulike-a  NDCG@10    combined mask+attention (DeepCF)              delta=+0.0168  p=0.0073  n=3
+  AMusic       HR@10      combined mask+attention (DeepCF)              delta=-0.0008  p=0.9714  n=3
+  AMusic       NDCG@10    combined mask+attention (DeepCF)              delta=+0.0044  p=0.6607  n=3
+  AToy         HR@10      combined mask+attention (DeepCF)              delta=+0.0282  p=0.7058  n=3
+  AToy         NDCG@10    combined mask+attention (DeepCF)              delta=+0.0100  p=0.7349  n=3
+  ml-1m        HR@10      pure mask effect (MIND)                       delta=-0.0566  p=0.2918  n=3
+  ml-1m        NDCG@10    pure mask effect (MIND)                       delta=-0.0291  p=0.3589  n=3
+  lastfm       HR@10      pure mask effect (MIND)                       delta=-0.0180  p=0.3406  n=3
+  lastfm       NDCG@10    pure mask effect (MIND)                       delta=-0.0242  p=0.3932  n=3
+  citeulike-a  HR@10      pure mask effect (MIND)                       delta=-0.0049  p=0.1930  n=3
+  citeulike-a  NDCG@10    pure mask effect (MIND)                       delta=-0.0033  p=0.0515  n=3
+  AMusic       HR@10      pure mask effect (MIND)                       delta=+0.0002  p=0.9496  n=3
+  AMusic       NDCG@10    pure mask effect (MIND)                       delta=+0.0025  p=0.4576  n=3
+  AToy         HR@10      pure mask effect (MIND)                       delta=-0.0125  p=0.0946  n=3
+* AToy         NDCG@10    pure mask effect (MIND)                       delta=-0.0128  p=0.0070  n=3
+* ml-1m        HR@10      architecture+capacity effect (MIND)           delta=+0.1933  p=0.0173  n=3
+* ml-1m        NDCG@10    architecture+capacity effect (MIND)           delta=+0.1384  p=0.0111  n=3
+* lastfm       HR@10      architecture+capacity effect (MIND)           delta=+0.0986  p=0.0045  n=3
+* lastfm       NDCG@10    architecture+capacity effect (MIND)           delta=+0.1234  p=0.0045  n=3
+* citeulike-a  HR@10      architecture+capacity effect (MIND)           delta=+0.0443  p=0.0012  n=3
+* citeulike-a  NDCG@10    architecture+capacity effect (MIND)           delta=+0.0835  p=0.0003  n=3
+* AMusic       HR@10      architecture+capacity effect (MIND)           delta=+0.0274  p=0.0252  n=3
+* AMusic       NDCG@10    architecture+capacity effect (MIND)           delta=+0.0219  p=0.0425  n=3
+  AToy         HR@10      architecture+capacity effect (MIND)           delta=+0.0386  p=0.0854  n=3
+  AToy         NDCG@10    architecture+capacity effect (MIND)           delta=+0.0321  p=0.0527  n=3
+* ml-1m        HR@10      headline efficiency (MIND)                    delta=+0.1367  p=0.0105  n=3
+* ml-1m        NDCG@10    headline efficiency (MIND)                    delta=+0.1093  p=0.0087  n=3
+* lastfm       HR@10      headline efficiency (MIND)                    delta=+0.0806  p=0.0098  n=3
+* lastfm       NDCG@10    headline efficiency (MIND)                    delta=+0.0992  p=0.0197  n=3
+* citeulike-a  HR@10      headline efficiency (MIND)                    delta=+0.0394  p=0.0100  n=3
+* citeulike-a  NDCG@10    headline efficiency (MIND)                    delta=+0.0801  p=0.0004  n=3
+* AMusic       HR@10      headline efficiency (MIND)                    delta=+0.0276  p=0.0401  n=3
+  AMusic       NDCG@10    headline efficiency (MIND)                    delta=+0.0244  p=0.0776  n=3
+  AToy         HR@10      headline efficiency (MIND)                    delta=+0.0260  p=0.1595  n=3
+  AToy         NDCG@10    headline efficiency (MIND)                    delta=+0.0193  p=0.1074  n=3
+* ml-1m        HR@10      pure mask effect (DCM)                        delta=+0.1132  p=0.0013  n=3
+* ml-1m        NDCG@10    pure mask effect (DCM)                        delta=+0.0713  p=0.0004  n=3
+  lastfm       HR@10      pure mask effect (DCM)                        delta=+0.0406  p=0.1538  n=3
+  lastfm       NDCG@10    pure mask effect (DCM)                        delta=+0.0640  p=0.1324  n=3
+  citeulike-a  HR@10      pure mask effect (DCM)                        delta=+0.0144  p=0.3120  n=3
+  citeulike-a  NDCG@10    pure mask effect (DCM)                        delta=+0.0134  p=0.4657  n=3
+  AMusic       HR@10      pure mask effect (DCM)                        delta=-0.0130  p=0.7053  n=3
+  AMusic       NDCG@10    pure mask effect (DCM)                        delta=-0.0041  p=0.8221  n=3
+  AToy         HR@10      pure mask effect (DCM)                        delta=+0.0153  p=0.1369  n=3
+  AToy         NDCG@10    pure mask effect (DCM)                        delta=+0.0092  p=0.2731  n=3
+  ml-1m        HR@10      pure architecture effect (DCM)                delta=+0.0414  p=0.0804  n=3
+* ml-1m        NDCG@10    pure architecture effect (DCM)                delta=+0.0415  p=0.0360  n=3
+  lastfm       HR@10      pure architecture effect (DCM)                delta=+0.0270  p=0.2712  n=3
+  lastfm       NDCG@10    pure architecture effect (DCM)                delta=+0.0371  p=0.1555  n=3
+* citeulike-a  HR@10      pure architecture effect (DCM)                delta=+0.0354  p=0.0443  n=3
+* citeulike-a  NDCG@10    pure architecture effect (DCM)                delta=+0.0691  p=0.0359  n=3
+  AMusic       HR@10      pure architecture effect (DCM)                delta=+0.0295  p=0.0772  n=3
+* AMusic       NDCG@10    pure architecture effect (DCM)                delta=+0.0295  p=0.0468  n=3
+  AToy         HR@10      pure architecture effect (DCM)                delta=+0.0282  p=0.1152  n=3
+  AToy         NDCG@10    pure architecture effect (DCM)                delta=+0.0210  p=0.2008  n=3
+* ml-1m        HR@10      capacity effect (DCM)                         delta=+0.0095  p=0.0235  n=3
+  ml-1m        NDCG@10    capacity effect (DCM)                         delta=+0.0061  p=0.1710  n=3
+  lastfm       HR@10      capacity effect (DCM)                         delta=+0.0057  p=0.2641  n=3
+  lastfm       NDCG@10    capacity effect (DCM)                         delta=+0.0148  p=0.1415  n=3
+  citeulike-a  HR@10      capacity effect (DCM)                         delta=-0.0040  p=0.6295  n=3
+  citeulike-a  NDCG@10    capacity effect (DCM)                         delta=+0.0034  p=0.3849  n=3
+* AMusic       HR@10      capacity effect (DCM)                         delta=-0.0160  p=0.0370  n=3
+* AMusic       NDCG@10    capacity effect (DCM)                         delta=-0.0120  p=0.0092  n=3
+  AToy         HR@10      capacity effect (DCM)                         delta=-0.0072  p=0.4363  n=3
+  AToy         NDCG@10    capacity effect (DCM)                         delta=-0.0059  p=0.2987  n=3
+* ml-1m        HR@10      headline: K heads vs 1 gated embedding (DCM)  delta=+0.1546  p=0.0112  n=3
+* ml-1m        NDCG@10    headline: K heads vs 1 gated embedding (DCM)  delta=+0.1128  p=0.0038  n=3
+* lastfm       HR@10      headline: K heads vs 1 gated embedding (DCM)  delta=+0.0676  p=0.0096  n=3
+* lastfm       NDCG@10    headline: K heads vs 1 gated embedding (DCM)  delta=+0.1010  p=0.0132  n=3
+* citeulike-a  HR@10      headline: K heads vs 1 gated embedding (DCM)  delta=+0.0498  p=0.0309  n=3
+* citeulike-a  NDCG@10    headline: K heads vs 1 gated embedding (DCM)  delta=+0.0825  p=0.0172  n=3
+  AMusic       HR@10      headline: K heads vs 1 gated embedding (DCM)  delta=+0.0165  p=0.6397  n=3
+  AMusic       NDCG@10    headline: K heads vs 1 gated embedding (DCM)  delta=+0.0253  p=0.1464  n=3
+* AToy         HR@10      headline: K heads vs 1 gated embedding (DCM)  delta=+0.0435  p=0.0133  n=3
+* AToy         NDCG@10    headline: K heads vs 1 gated embedding (DCM)  delta=+0.0302  p=0.0378  n=3
+* ml-1m        HR@10      RP-UCB vs multi-interest at 1/7 capacity (DCM) delta=+0.1641  p=0.0118  n=3
+* ml-1m        NDCG@10    RP-UCB vs multi-interest at 1/7 capacity (DCM) delta=+0.1189  p=0.0068  n=3
+* lastfm       HR@10      RP-UCB vs multi-interest at 1/7 capacity (DCM) delta=+0.0733  p=0.0093  n=3
+* lastfm       NDCG@10    RP-UCB vs multi-interest at 1/7 capacity (DCM) delta=+0.1159  p=0.0023  n=3
+  citeulike-a  HR@10      RP-UCB vs multi-interest at 1/7 capacity (DCM) delta=+0.0458  p=0.0929  n=3
+* citeulike-a  NDCG@10    RP-UCB vs multi-interest at 1/7 capacity (DCM) delta=+0.0859  p=0.0201  n=3
+  AMusic       HR@10      RP-UCB vs multi-interest at 1/7 capacity (DCM) delta=+0.0006  p=0.9867  n=3
+  AMusic       NDCG@10    RP-UCB vs multi-interest at 1/7 capacity (DCM) delta=+0.0133  p=0.3711  n=3
+* AToy         HR@10      RP-UCB vs multi-interest at 1/7 capacity (DCM) delta=+0.0362  p=0.0355  n=3
+* AToy         NDCG@10    RP-UCB vs multi-interest at 1/7 capacity (DCM) delta=+0.0243  p=0.0070  n=3
+
+  11 comparisons x 5 datasets requested; rows above are those with at least 2 shared seeds.

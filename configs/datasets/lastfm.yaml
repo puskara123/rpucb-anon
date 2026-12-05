@@ -1,0 +1,12 @@
+# lastfm -- smallest catalog of the five. From the DeepCF release
+# (https://github.com/familyld/DeepCF, Data/lastfm.*.rating) into data/lastfm/,
+# then `python -m src.data.preprocess.deepcf_dropin --dataset lastfm`.
+dataset: lastfm
+data_path: data/lastfm
+batch_size: 256
+
+expected_stats:
+  users: 1741
+  items: 2665
+  interactions: 69149
+  sparsity: 98.51

@@ -1,0 +1,5 @@
+# Model 7 -- unmasked Pinterest DCM control, K=7 fixed (Pinterest Table 6).
+# Loss: sampled softmax + logQ (PSEUDOCODE.md §3.1). The logQ term is
+# exactly inert under
+# uniform negative sampling and is implemented for fidelity (PSEUDOCODE.md §3.1).
+model: dcm
