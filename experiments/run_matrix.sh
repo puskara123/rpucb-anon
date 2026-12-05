@@ -20,10 +20,7 @@
 # temp-file-and-rename, so a job killed mid-write leaves either a complete
 # artifact or none -- never a truncated one that skip-existing would
 # mistake for finished.
-#
-# One log per run under logs/. Failures do not abort the matrix: one model
-# that OOMs on the largest dataset should not cost you the other 149 runs.
-# Check the summary at the end for what to re-run.
+
 
 set -uo pipefail
 

@@ -1,18 +1,3 @@
-"""
-Check every dataset's rating files against its committed manifest.
-
-    python experiments/verify_data.py
-
-Run it on the laptop before transferring, and on the shared GPU machine after. Standard
-library only, so it runs before torch is even installed.
-
-The manifests must reach the shared GPU machine through git and the rating files
-through scp -- never both through scp. A manifest copied alongside the
-data it describes proves only that the two copies agree with each other;
-the point is to prove the data matches what was committed. That is why
-the second check below exists: if scp overwrote a manifest with a
-different one, `git diff` shows it.
-"""
 
 import hashlib
 import json

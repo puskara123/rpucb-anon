@@ -3,4 +3,4 @@
 # no fixed (user, k) table to index the way dcm_rpucb_multi has one (PSEUDOCODE.md §1).
 model: mind_rpucb_multi
 adaptive_k: true
-beta: 1.0
+beta: 0.25

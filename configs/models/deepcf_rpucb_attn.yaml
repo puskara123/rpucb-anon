@@ -2,4 +2,4 @@
 # effect with the mask held fixed. Shares model 2's beta so the
 # `deepcf_rpucb -> deepcf_rpucb_attn` row stays a single-variable change.
 model: deepcf_rpucb_attn
-beta: 1.0
+beta: 0.0

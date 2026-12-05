@@ -3,4 +3,4 @@
 # the MIND tower with one adaptively-masked embedding, not as multi-interest
 # (PSEUDOCODE.md §7's design note).
 model: mind_rpucb
-beta: 1.0
+beta: 0.25

@@ -1,15 +1,4 @@
-#!/usr/bin/env bash
-#
-# Run before each session on the shared GPU machine:
-#
-#     ./experiments/check_machine.sh
-#     ./experiments/check_machine.sh /path/to/shared-storage/rpucb
-#         (the second form also tests a checkpoint root)
-#
-# Shared machine, so the question is not "is a GPU free right now" but
-# "has it been free for a while, and is anyone about to want it back".
-# A single nvidia-smi snapshot can catch a busy job between batches and
-# call its GPU idle.
+
 
 CKPT_ROOT="${1:-}"
 
